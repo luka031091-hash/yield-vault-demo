@@ -1,0 +1,8 @@
+out/
+cache/
+broadcast/
+.env
+.DS_Store
+Пояснення.md
+.claude/
+CLAUDE-SECURITY-*/
